@@ -1,3 +1,5 @@
+**This is the old page. mysthud now lives at [mysthud.titan.tf](https://mysthud.titan.tf), with its code at [titantf/mysthud](https://github.com/titantf/mysthud).**
+
 Credits
 ----
 HUDs
@@ -36,27 +38,15 @@ I do not make huds and have limited knowledge on it, therefore you may find the 
 
 Installation
 ----
-1. Download the [latest release](https://github.com/my3t/mystHUD/archive/master.zip). This will download `mystHUD-master.zip`.
-2. Navigate to `C:\Program Files (x86)\Steam\SteamApps\common\Team Fortress 2\tf\custom`.
-3. Extract .zip file contents into the `custom` folder.
-4. Ensure that the final file structure should resembles the following.
-```
-tf
-└── custom
-    └── mystHUD
-        ├── materials
-        ├── resource
-        ├── scripts
-        ├── sound
-        ├── README.md
-        └── info.vdf
-```
-5. Restart your game.
+1. Download [`mysthud.zip`](https://github.com/titantf/mysthud/releases/latest/download/mysthud.zip) from the latest release.
+2. Make a folder named `mysthud` in `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom` and extract the zip into it.
+3. Remove any other HUD from `custom`, because TF2 loads one HUD at a time.
+4. Restart your game.
 
 Updating
 ----
 1. Uninstall the hud by deleting the folder you installed from your tf/custom directory.
-2. Download the [latest release](https://github.com/my3t/mystHUD/archive/master.zip) and follow the installation instructions from above.
+2. Download the [latest release](https://github.com/titantf/mysthud/releases/latest/download/mysthud.zip) and follow the installation instructions from above.
 3. Restart your game.
 
 Uninstall
